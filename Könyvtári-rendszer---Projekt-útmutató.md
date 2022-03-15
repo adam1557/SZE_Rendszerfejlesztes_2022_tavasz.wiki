@@ -44,12 +44,7 @@ A projektet megalapozó, annak előrehaladását biztosító általános tevéke
 
 #### Ötletek
 
-[Könyvtárműködés](https://github.com/adam1557/SZE_Rendszerfejlesztes_2022_tavasz/blob/edced2388f119700d5e54c5ee66377001cc9e833/2.%C3%B3ra/k%C3%A9zzel%20k%C3%A9sz%C3%ADtett%20rajzok,modellek,tervek/konyvtarMukodes_v01.docx)
-
-[Könyvtárműködés](../2.%C3%B3ra/k%C3%A9zzel%20k%C3%A9sz%C3%ADtett%20rajzok,modellek,tervek/konyvtarMukodes_v01.docx)
-
-
-[Könyvtárműködés](2.%C3%B3ra/k%C3%A9zzel%20k%C3%A9sz%C3%ADtett%20rajzok,modellek,tervek/konyvtarMukodes_v01.docx)
+[Könyvtárműködés](../blob/main/2.%C3%B3ra/k%C3%A9zzel%20k%C3%A9sz%C3%ADtett%20rajzok,modellek,tervek/konyvtarMukodes_v01.docx)
 
 # Glossary
 - **Fiktív Könyvtár**: Egy fiktív városi könyvtár neve.
