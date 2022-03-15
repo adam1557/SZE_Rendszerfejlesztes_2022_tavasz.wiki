@@ -38,9 +38,18 @@ A projektet megalapozó, annak előrehaladását biztosító általános tevéke
 ## Általános feladathalmazok, általános kockázatok
 Általános feladathalmazok (general task sets) az egyes résztevékenységek alatt, továbbá a tevékenység potenciális kockázatainak, akadályainak és kihivásainak szemléltetése vizuális formában.
 
-### Miro ábra
+### Miro ábra 
 - [Exportált ábra](https://github.com/adam1557/SZE_Rendszerfejlesztes_2022_tavasz/tree/main/2.óra/miro/altalanos_folyamatkeretrendszer.jpg)
 - [Ábra módosítása](https://miro.com/welcomeonboard/S3R0Vkh3MURGUlpaUHdyUlRENGZZYWZZSFdoSzJNM21kUHo3WWwycUlBQk1MR1JzSVR2d3dPdUJHUTdBVkpJcXwzNDU4NzY0NTE5MzEwNjE3ODAx?invite_link_id=678910899248)
+
+#### Ötletek
+
+[Könyvtárműködés](https://github.com/adam1557/SZE_Rendszerfejlesztes_2022_tavasz/blob/edced2388f119700d5e54c5ee66377001cc9e833/2.%C3%B3ra/k%C3%A9zzel%20k%C3%A9sz%C3%ADtett%20rajzok,modellek,tervek/konyvtarMukodes_v01.docx)
+
+[Könyvtárműködés](../2.%C3%B3ra/k%C3%A9zzel%20k%C3%A9sz%C3%ADtett%20rajzok,modellek,tervek/konyvtarMukodes_v01.docx)
+
+
+[Könyvtárműködés](2.%C3%B3ra/k%C3%A9zzel%20k%C3%A9sz%C3%ADtett%20rajzok,modellek,tervek/konyvtarMukodes_v01.docx)
 
 # Glossary
 - **Fiktív Könyvtár**: Egy fiktív városi könyvtár neve.
