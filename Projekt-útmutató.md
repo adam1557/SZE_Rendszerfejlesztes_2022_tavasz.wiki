@@ -72,3 +72,6 @@ Lásd: [Fejlesztési termékek](Fejlesztési-termékek)
 - **Könyvtári felhasználók**: A könyvtárba járó olvasók és a könyvtár szolgáltatásait távolról igénybe vevő személyek.
 - **Alkalmazotti felhasználók**: A könyvtárban dolgozó személyek (például: könyvtáros).
 - **Automatizált felhasználó**: Gépi felhasználó, ami a rendszer nevében operál az automatizált tevékenységek esetén.
+- **Könyvkölcsönzés**: Könyv ideiglenes elvitele a könyvtárból, meghatározott időre és feltételek mellett.
+- **Könyvfoglalás**: Kölcsönzési igény azokra a példányokra, amik a könyvtárban vannak az adott pillanatban és kölcsönzésre alkalmassá lettek nyilvánítva.
+- **Előjegyzés**: Kölcsönzési igény a könyvfoglaláshoz hasonlóan, viszont olyan példányokra vonatkozóan, amike jelenleg nem találhatók a könyvtárban.
